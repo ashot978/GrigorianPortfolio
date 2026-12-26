@@ -377,7 +377,7 @@
   color: #d4c5e4;
   font-size: .85rem;
 }
-.cth-widget-scroll { overflow-x: auto; scrollbar-color: #705881 #21172f; }
+.cth-widget-scroll { position: relative; overflow-x: auto; scrollbar-color: #705881 #21172f; }
 .cth-widget-scroll:focus-visible { outline: 2px solid #d9b8ff; outline-offset: -2px; }
 .cth-widget-table {
   width: 100%;
