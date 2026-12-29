@@ -3,12 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore a coastal fantasy world in search of your missing brother. Follow clues, take on enemies and choose the weapons and abilities that suit your style.">
+  <meta name="description" content="Drownsong is an Android action RPG in development, combining a story campaign, procedural survival, free-form base building and real-time combat.">
   <title>Drownsong · AshLab Studios</title>
   <link rel="icon" type="image/webp" href="../../assets/drownsong.webp">
   <link rel="stylesheet" href="../../assets/studio.css">
   <link rel="stylesheet" href="../../assets/catalog.css?v=2">
   <script src="../../assets/scroll.js" defer></script>
+  <style>
+    .ds-kicker { color: var(--muted); font-size: .85rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .ds-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+    .ds-card { border:1px solid currentColor; border-radius:1rem; padding:clamp(1.2rem,3vw,2rem); }
+    .ds-card h3 { margin:.4rem 0 .8rem; }
+    .ds-feature { grid-column:1/-1; }
+    .ds-links { display:flex; flex-wrap:wrap; gap:1rem; margin-top:1.5rem; }
+    .ds-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+    .ds-gallery figure { margin:0; }
+    .ds-gallery img { width:100%; height:auto; border-radius:1rem; display:block; }
+    .ds-gallery figcaption { font-size:.85rem; color:var(--muted); margin-top:.5rem; }
+    @media(max-width:650px){ .ds-grid,.ds-gallery { grid-template-columns:1fr; } }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main-content">Skip to content</a>
@@ -16,6 +29,7 @@
     <a class="wordmark" href="../../work/ashlab-studios/"><img class="studio-mark" src="../../assets/ashlab-orbit-icon.webp" width="32" height="32" alt=""> AshLab Studios</a>
     <nav class="nav" aria-label="Main navigation">
       <a href="../../work/ashlab-studios/#apps">All apps &amp; games</a>
+      <a href="#gameplay">Gameplay</a>
       <a href="#faq">FAQ</a>
       <a href="../../work/ashlab-studios/#support">Support</a>
     </nav>
@@ -25,33 +39,46 @@
       <div>
         <div class="app-top">
           <img class="project-icon" src="../../assets/drownsong.webp" width="384" height="384" alt="">
-          <span class="availability">In development</span>
+          <span class="availability">In development · v0.54.2</span>
         </div>
-        <p class="eyebrow">Android · Action RPG · Dutch</p>
+        <p class="eyebrow">Android · Action RPG · Open-world survival</p>
         <h1 id="game-title">Drownsong</h1>
-
-        <p class="lede">Explore a coastal fantasy world in search of your missing brother. Follow clues, take on enemies and choose the weapons and abilities that suit your style.</p>
+        <p class="lede">Follow the tide. Forge your own path.</p>
+        <p>Uncover the mystery of Nera's missing brother in a coastal fantasy campaign, or venture into a procedurally generated wilderness where you can gather, craft, fight and build a home of your own.</p>
+        <div class="ds-links"><a class="button" href="#gameplay">Explore the game</a><a href="#latest">What's new</a></div>
       </div>
       <figure>
-        <img src="../../assets/drownsong-harbour.webp" width="960" height="540" alt="A harbour scene with a wooden dock, a stone cottage and combat controls on the right.">
-        <figcaption>Gameplay screenshot from an early Android build.</figcaption>
+        <img src="../../assets/drownsong-harbour.webp" width="960" height="540" alt="A coastal harbour with a wooden dock, stone cottage and on-screen combat controls.">
+        <figcaption>Early Android gameplay screenshot. Visuals and mechanics have evolved since this capture.</figcaption>
       </figure>
     </section>
-    <section id="faq" class="section faq" aria-labelledby="faq-title">
+    <section class="section" id="gameplay" aria-labelledby="gameplay-title">
+      <p class="ds-kicker">Two ways to adventure</p>
+      <h2 id="gameplay-title">One world of possibilities</h2>
+      <div class="ds-grid">
+        <article class="ds-card"><p class="ds-kicker">01 / Campaign</p><h3>Follow Nera's story</h3><p>Search for your missing brother, follow letters and clues, meet residents and uncover the secrets of a connected coastal world. Explore settlements, forests and dangerous ruins, take on optional elite encounters and discover new equipment.</p></article>
+        <article class="ds-card"><p class="ds-kicker">02 / Survival</p><h3>Make the wilderness your home</h3><p>Gather wood, stone and other resources, craft tools, unlock recipes with a workbench and trade with local residents. Establish a camp, store supplies in chests and set a home respawn point in supported buildings.</p></article>
+        <article class="ds-card"><p class="ds-kicker">03 / Procedural exploration</p><h3>A new horizon with every seed</h3><p>Explore an expanding landscape with varied biome shapes, sizes and transitions. Terrain streams around Nera as she travels, with settlements, resources, quiet stretches and dangerous encounters. Enemies become more challenging farther from the starting area. Resume your saved expedition or generate a new world.</p></article>
+        <article class="ds-card"><p class="ds-kicker">04 / Base building</p><h3>Build beyond the grid</h3><p>Place foundations, walls, doors and roofs, level supported terrain plots and create upper floors using the original building system. Free building introduces rotated houses and joined angled fences, including a twelve-sided enclosure with a gate.</p></article>
+        <article class="ds-card ds-feature"><p class="ds-kicker">05 / Combat &amp; progression</p><h3>Fight, adapt, survive</h3><p>Switch weapon styles, use abilities and directional dodges, compare loot and improve your equipment. Roaming enemy patrols can pass your camp, alert allies and pursue you across terrain chunks. Watch for group leaders with powerful attacks and enhanced loot rewards.</p></article>
+      </div>
+    </section>
+    <section class="section" id="latest" aria-labelledby="latest-title">
+      <p class="ds-kicker">Development update / v0.54.2</p>
+      <h2 id="latest-title">Freedom to build</h2>
+      <p>Rotate a house in 15-degree increments and extend its own local foundation grid. Create angled fence chains or place a complete polygonal enclosure with a working gate. Building orientation persists in saved expeditions.</p>
+      <p>Rotated houses currently support the ground floor only. Upper storeys, terrain grading for building plots and camp furnishings remain part of the original grid-based system. Device playtesting is ongoing.</p>
+    </section>
+    <section class="section" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
       <div class="questions">
-        <details>
-          <summary>What kind of game is Drownsong?</summary>
-          <p>Drownsong is a story-driven action RPG for Android. You explore the world, talk to characters and fight enemies in real time.</p>
-        </details>
-        <details>
-          <summary>How does combat work?</summary>
-          <p>Use the on-screen controls to move, attack and switch weapons. You can try different combinations of abilities as you play.</p>
-        </details>
-        <details>
-          <summary>Can I download Drownsong?</summary>
-          <p>Drownsong is still in development. There’s no public download or confirmed release date yet.</p>
-        </details>
+        <details><summary>What kind of game is Drownsong?</summary><p>An Android action RPG combining a story-driven campaign with a separate procedural open-world survival mode.</p></details>
+        <details><summary>Are campaign and survival progress separate?</summary><p>Yes. The campaign and open-world expedition have separate saves. Starting a new expedition can replace your previous open-world save after confirmation without deleting campaign progress.</p></details>
+        <details><summary>Is every survival world different?</summary><p>World generation uses a seed that determines the landscape. Choose a world number or generate a new one, then resume your saved expedition later.</p></details>
+        <details><summary>Can I build my own house?</summary><p>Yes. Build foundations, walls, doors, roofs and fences. Version 0.54.2 adds rotated ground-floor houses and polygonal enclosures. Upper floors are currently supported through the original grid system.</p></details>
+        <details><summary>How does combat work?</summary><p>Real-time touch controls let you move, attack, change weapon styles, use abilities and dodge. Enemies can patrol, pursue and alert their allies.</p></details>
+        <details><summary>Can I download Drownsong?</summary><p>Drownsong is in active development for Android. Public download availability and a Google Play release date have not been confirmed.</p></details>
+        <details><summary>Do the images represent the latest build?</summary><p>The current page uses an earlier gameplay capture. Features described here reflect development version 0.54.2; the game's visuals and interface continue to evolve.</p></details>
       </div>
     </section>
   </main>
